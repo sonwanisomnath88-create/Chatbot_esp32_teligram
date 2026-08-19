@@ -7,7 +7,7 @@ const char* ssid = "ims";
 const char* password = "112345678";
 
 // ================= Telegram =================
-#define BOT_TOKEN "8826894388:AAFcIa_tE_yElGnrjtc_-dVlXbn7Q0-92QQ"
+#define BOT_TOKEN ""
 #define CHAT_ID "1560947720"
 
 // ================= Telegram Setup =================
